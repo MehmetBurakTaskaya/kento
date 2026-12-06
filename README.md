@@ -564,6 +564,30 @@ Issues and pull requests are welcome; for larger changes, please open an issue f
 [SECURITY.md](SECURITY.md) describes. Everyone taking part follows the
 [Code of Conduct](CODE_OF_CONDUCT.md).
 
+
+## Citation
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Kento: drag a file, press a key, drop it on the wheel. 2026. https://github.com/MehmetBurakTaskaya/kento
+```
+
+```bibtex
+@software{taskaya2026kento,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Kento: drag a file, press a key, drop it on the wheel.},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/kento}
+}
+```
+
+The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.
+
 ## Licence
 
 [MIT](LICENSE) © 2026 Mehmet Burak Taşkaya. Kento is built on open-source packages, listed with

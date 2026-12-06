@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Kento: drag a file, press a key, drop it on the wheel"
+message: "If you use this work, please cite this repository."
+type: software
+authors:
+  - family-names: Taşkaya
+    given-names: Mehmet Burak
+    orcid: "https://orcid.org/0009-0002-0178-5199"
+repository-code: "https://github.com/MehmetBurakTaskaya/kento"
+license: MIT
+date-released: 2026-11-15

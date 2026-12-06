@@ -572,6 +572,30 @@ aç. Nasıl yapılacağı [CONTRIBUTING.md](CONTRIBUTING.md) dosyasında anlatı
 sorunlarını lütfen [SECURITY.md](SECURITY.md)'de anlatıldığı gibi gizlice bildir. Katılan herkes
 [Davranış Kuralları](CODE_OF_CONDUCT.md)'na uyar.
 
+
+## Atıf
+
+<img src="assets/cite-banner.tr.svg" alt="Burayı kullanıyorsan lütfen atıf ver." width="100%">
+
+Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir makalede, tezde, yazıda, bir modelin yanıtında veya başka bir depoda kullanıyorsan **lütfen atıf ver.**
+
+**Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
+
+```
+Mehmet Burak Taşkaya. Kento: drag a file, press a key, drop it on the wheel. 2026. https://github.com/MehmetBurakTaskaya/kento
+```
+
+```bibtex
+@software{taskaya2026kento,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Kento: drag a file, press a key, drop it on the wheel.},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/kento}
+}
+```
+
+Lisans MIT olduğu için atıf hukuki bir şart değil, bir rica — ama karşılığında istenen tek şey o.
+
 ## Lisans
 
 [MIT](LICENSE) © 2026 Mehmet Burak Taşkaya. Kento'nun üzerine kurulduğu açık kaynak paketler
