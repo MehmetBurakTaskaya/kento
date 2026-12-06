@@ -587,7 +587,7 @@ Mehmet Burak Taşkaya. Kento: drag a file, press a key, drop it on the wheel.
 }
 ```
 
-The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.
+Please cite it even where you are not required to — a citation is how this work stays traceable to its source, and it is the only thing it asks of you.
 
 ## Licence
 

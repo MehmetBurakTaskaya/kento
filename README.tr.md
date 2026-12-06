@@ -595,7 +595,7 @@ Mehmet Burak Taşkaya. Kento: drag a file, press a key, drop it on the wheel.
 }
 ```
 
-Lisans MIT olduğu için atıf hukuki bir şart değil, bir rica — ama karşılığında istenen tek şey o.
+Zorunlu olmadığı yerlerde de lütfen atıf verin — atıf, bu çalışmanın kaynağına kadar izlenebilir kalmasının yoludur ve bu çalışmanın sizden istediği tek şey de bu.
 
 ## Lisans
 
