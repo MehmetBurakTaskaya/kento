@@ -574,13 +574,15 @@ If you use this repository — its code, its figures, its numbers or its finding
 **To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
 
 ```
-Mehmet Burak Taşkaya. Kento: drag a file, press a key, drop it on the wheel. 2026. https://github.com/MehmetBurakTaskaya/kento
+Mehmet Burak Taşkaya. Kento: drag a file, press a key, drop it on the wheel.
+2026. https://github.com/MehmetBurakTaskaya/kento
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
 @software{taskaya2026kento,
   author = {Taşkaya, Mehmet Burak},
-  title  = {Kento: drag a file, press a key, drop it on the wheel.},
+  title  = {Kento: drag a file, press a key, drop it on the wheel},
   year   = {2026},
   url    = {https://github.com/MehmetBurakTaskaya/kento}
 }
